@@ -1,7 +1,7 @@
 # Agent guide: herdr-web-gcp
 
 A generic, public (MIT) template for putting herdr-web-ui behind Google IAP on Cloud Run via a tsnet proxy. Read
-`README.md` and `docs/design.md` first.
+`README.md` and `infra/README.md` first.
 
 ## Rules
 - **This repo is public.** Never commit organisation names, project/folder/billing IDs, tailnet names, device IPs,
