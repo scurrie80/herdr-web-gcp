@@ -21,3 +21,5 @@ client_secret*.json
 .claude/
 .vscode/
 .idea/
+
+.worktrees/
